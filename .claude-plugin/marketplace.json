@@ -73,6 +73,18 @@
       "category": "design"
     },
     {
+      "name": "design",
+      "description": "Accelerate design workflows \u2014 critique, design system management, UX writing, accessibility audits, research synthesis, and dev handoff. From exploration to pixel-perfect specs.",
+      "source": "./plugins/design/design",
+      "category": "design"
+    },
+    {
+      "name": "figma",
+      "description": "Plugin that includes the Figma MCP server and Skills for common workflows",
+      "source": "./plugins/design/figma",
+      "category": "design"
+    },
+    {
       "name": "superpowers",
       "source": "./plugins/engineering/superpowers",
       "description": "Core skills library: TDD, debugging, collaboration patterns, and proven techniques",
@@ -87,9 +99,33 @@
       "category": "engineering"
     },
     {
+      "name": "ponytail",
+      "description": "Lazy senior dev mode. Forces the simplest, shortest solution that actually works: YAGNI, stdlib first, no unrequested abstractions.",
+      "source": "./plugins/engineering/ponytail",
+      "category": "engineering"
+    },
+    {
+      "name": "agent-skills",
+      "description": "Production-grade engineering skills for AI coding agents \u2014 covering the full software development lifecycle from spec to ship.",
+      "source": "./plugins/engineering/agent-skills",
+      "category": "engineering"
+    },
+    {
+      "name": "engineering",
+      "description": "Streamline engineering workflows \u2014 standups, code review, architecture decisions, incident response, and technical documentation. Works with your existing tools or standalone.",
+      "source": "./plugins/engineering/engineering",
+      "category": "engineering"
+    },
+    {
       "name": "browser-testing",
       "description": "playwright-cli: browser automation and Playwright tests (needs the playwright-cli CLI)",
       "source": "./plugins/testing/browser-testing",
+      "category": "testing"
+    },
+    {
+      "name": "chrome-devtools-mcp",
+      "description": "Reliable automation, in-depth debugging, and performance analysis in Chrome using Chrome DevTools and Puppeteer",
+      "source": "./plugins/testing/chrome-devtools-mcp",
       "category": "testing"
     },
     {
@@ -112,10 +148,52 @@
       "category": "documents"
     },
     {
+      "name": "productivity",
+      "description": "Manage tasks, plan your day, and build up memory of important context about your work. Syncs with your calendar, email, and chat to keep everything organized and on track.",
+      "source": "./plugins/productivity/productivity",
+      "category": "productivity"
+    },
+    {
+      "name": "desktop-commander",
+      "description": "MCP server for terminal commands, process management, and file operations across text files, code, PDF, DOCX, Excel, images, and structured data",
+      "source": "./plugins/productivity/desktop-commander",
+      "category": "productivity"
+    },
+    {
+      "name": "microsoft-docs",
+      "description": "Access official Microsoft documentation, API references, and code samples for Azure, .NET, Windows, and more.",
+      "source": "./plugins/microsoft/microsoft-docs",
+      "category": "microsoft"
+    },
+    {
       "name": "caveman",
       "description": "Talk like caveman. Cut filler. Keep technical details explicit.",
       "source": "./plugins/writing-style/caveman",
       "category": "writing-style"
+    },
+    {
+      "name": "caveman-lite",
+      "description": "Talk like caveman. Short words, short sentences, no fluff.",
+      "source": "./plugins/writing-style/caveman-lite",
+      "category": "writing-style"
+    },
+    {
+      "name": "watermarks-remover",
+      "description": "Remove multi-vendor AI provenance marks: invisible Unicode (Layer A), statistical text watermarks via rewrite (Layer B), and C2PA/EXIF/XMP/container metadata on images, documents, and media. Ships the remove-ai-marks skill (thin client over the repo's HTTP service) and the self-contained clean-user-facing-text skill.",
+      "source": "./plugins/writing-style/watermarks-remover",
+      "category": "writing-style"
+    },
+    {
+      "name": "skill-creator",
+      "description": "Create new skills, improve existing skills, and measure skill performance. Use when users want to create a skill from scratch, update or optimize an existing skill, run evals to test a skill, or benchmark skill performance with variance analysis.",
+      "source": "./plugins/plugin-tools/skill-creator",
+      "category": "plugin-tools"
+    },
+    {
+      "name": "cowork-plugin-management",
+      "description": "Create, customize, and manage plugins tailored to your organization's tools and workflows. Configure MCP servers, adjust plugin behavior, and adapt templates to match how your team works.",
+      "source": "./plugins/plugin-tools/cowork-plugin-management",
+      "category": "plugin-tools"
     }
   ]
 }

@@ -13,13 +13,27 @@ claude plugin install web-design@claude-skills
 claude plugin install ui-ux-pro-max@claude-skills
 claude plugin install emil@claude-skills
 claude plugin install taste-skill@claude-skills
+claude plugin install design@claude-skills
+claude plugin install figma@claude-skills
 claude plugin install superpowers@claude-skills
 claude plugin install knowledge-graph@claude-skills
+claude plugin install agent-skills@claude-skills
+claude plugin install engineering@claude-skills
 claude plugin install browser-testing@claude-skills
+claude plugin install chrome-devtools-mcp@claude-skills
 claude plugin install security@claude-skills
 claude plugin install document-skills@claude-skills
+claude plugin install productivity@claude-skills
+claude plugin install desktop-commander@claude-skills
+claude plugin install microsoft-docs@claude-skills
 claude plugin install caveman@claude-skills
+claude plugin install caveman-lite@claude-skills
+claude plugin install watermarks-remover@claude-skills --config hook_mode=check
+claude plugin install skill-creator@claude-skills
+claude plugin install cowork-plugin-management@claude-skills
 ```
+
+Install `ponytail` from inside a Claude Code session instead: `/plugin install ponytail@claude-skills`. It asks for its settings; keep `ledger` on and leave the webhook blank so nothing is sent anywhere.
 
 Update later with `claude plugin marketplace update claude-skills`. Skills are namespaced by plugin, e.g. `/design-styles:cafe`.
 
@@ -43,6 +57,8 @@ Some skills call a command-line tool that each laptop installs once:
 | `ui-ux-pro-max` | banner-design, brand, design, design-system, slides, ui-styling, ui-ux-pro-max | nextlevelbuilder/ui-ux-pro-max-skill | MIT |
 | `emil` | 21 skills | emilkowalski/skills | MIT |
 | `taste-skill` | taste-skill | Leonxlnx/taste-skill | MIT |
+| `design` | accessibility-review, design-critique, design-handoff, design-system, research-synthesis, user-research, ux-copy | Claude account: anthropics/knowledge-work-plugins | Apache-2.0 |
+| `figma` | 17 skills | Claude account: Figma | not stated |
 
 ### engineering
 
@@ -50,12 +66,16 @@ Some skills call a command-line tool that each laptop installs once:
 |---|---|---|---|
 | `superpowers` | 15 skills | obra/superpowers | MIT |
 | `knowledge-graph` | graphify | Graphify-Labs/graphify | Apache-2.0 |
+| `ponytail` | ponytail, ponytail-audit, ponytail-debt, ponytail-gain, ponytail-help, ponytail-review | Claude account: Dietrich Gebert | MIT |
+| `agent-skills` | 26 skills | Claude account: addyosmani/agent-skills | MIT |
+| `engineering` | 10 skills | Claude account: anthropics/knowledge-work-plugins | Apache-2.0 |
 
 ### testing
 
 | Plugin | Skills | From | License |
 |---|---|---|---|
 | `browser-testing` | playwright-cli | microsoft/playwright-cli | Apache-2.0 |
+| `chrome-devtools-mcp` | a11y-debugging, chrome-devtools, chrome-devtools-cli, cookie-debugging, debug-optimize-lcp, inspect-in-devtools, memory-leak-debugging, troubleshooting | Claude account: ChromeDevTools/chrome-devtools-mcp | Apache-2.0 |
 
 ### security
 
@@ -69,14 +89,38 @@ Some skills call a command-line tool that each laptop installs once:
 |---|---|---|---|
 | `document-skills` | docx, pdf, pptx, xlsx | anthropics/skills | Apache-2.0 |
 
+### productivity
+
+| Plugin | Skills | From | License |
+|---|---|---|---|
+| `productivity` | memory-management, start, task-management, update | Claude account: anthropics/knowledge-work-plugins | Apache-2.0 |
+| `desktop-commander` | ai-tools-setup, computer-health-check, desktop-commander-overview, knowledge-base, obsidian-vault, terminal | Claude account: Desktop Commander | not stated |
+
+### microsoft
+
+| Plugin | Skills | From | License |
+|---|---|---|---|
+| `microsoft-docs` | microsoft-code-reference, microsoft-docs, microsoft-skill-creator | Claude account: MicrosoftDocs/mcp | CC-BY-4.0 |
+
 ### writing-style
 
 | Plugin | Skills | From | License |
 |---|---|---|---|
 | `caveman` | 22 skills | JuliusBrussee/caveman | Apache-2.0 / MIT |
+| `caveman-lite` | caveman | Claude account: akramsystems/caveman (renamed from caveman) | MIT |
+| `watermarks-remover` | clean-user-facing-text, remove-ai-marks | Claude account: watermarks-remover contributors | MIT |
+
+### plugin-tools
+
+| Plugin | Skills | From | License |
+|---|---|---|---|
+| `skill-creator` | skill-creator | Claude account: anthropics/claude-plugins-official | Apache-2.0 |
+| `cowork-plugin-management` | cowork-plugin-customizer, create-cowork-plugin | Claude account: anthropics/knowledge-work-plugins | Apache-2.0 |
 
 These are frozen copies: a plugin only changes here when its folder under `plugins/` is replaced with a newer copy.
 
+Plugins marked "Claude account" are copies of the ones the desktop app loads for my account; installing them here makes them work in the terminal and VS Code too. On a machine where the desktop app already loads them, install them from here only if you want them outside the app: in the app they would load twice. Several of them (engineering, design, productivity, figma, microsoft-docs, chrome-devtools-mcp, desktop-commander) add MCP servers; the connector ones (Slack, Asana, Notion, ...) ask you to sign in before they work.
+
 ## Not in this repo
 
-Plugins that come with the Claude account (ponytail, engineering, design, figma, ...) load in the desktop app after signing in.
+`anthropic-skills`: the desktop app's own built-in skills (browser, computer use, artifacts), which only work inside the app.
