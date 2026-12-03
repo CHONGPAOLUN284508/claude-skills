@@ -13,10 +13,13 @@ claude plugin install web-design@claude-skills
 claude plugin install ui-ux-pro-max@claude-skills
 claude plugin install emil@claude-skills
 claude plugin install taste-skill@claude-skills
+claude plugin install frontend-design@claude-skills
+claude plugin install impeccable@claude-skills
 claude plugin install design@claude-skills
 claude plugin install figma@claude-skills
 claude plugin install superpowers@claude-skills
 claude plugin install knowledge-graph@claude-skills
+claude plugin install egm@claude-skills
 claude plugin install agent-skills@claude-skills
 claude plugin install engineering@claude-skills
 claude plugin install browser-testing@claude-skills
@@ -46,6 +49,18 @@ Some skills call a command-line tool that each laptop installs once:
 | security | `skillspector` | `uv tool install --python 3.13 git+https://github.com/NVIDIA/SkillSpector.git` |
 | taste-skill | Node 22+, Chrome | `winget install OpenJS.NodeJS.LTS` |
 
+`impeccable` downloads its design-check engine from the project's GitHub releases on first use (checksum-verified). Its hooks run after each file edit and at the end of each turn.
+
+CodeGraph is not a plugin: it's a CLI plus an MCP server, installed per laptop. Telemetry is on by default, so turn it off before wiring it into Claude Code:
+
+```powershell
+npm install -g @colbymchenry/codegraph
+codegraph telemetry off
+codegraph install --target claude --location global --yes
+```
+
+Then run `codegraph init` once in each project you want indexed.
+
 ## Plugins by category
 
 ### design
@@ -57,6 +72,8 @@ Some skills call a command-line tool that each laptop installs once:
 | `ui-ux-pro-max` | banner-design, brand, design, design-system, slides, ui-styling, ui-ux-pro-max | nextlevelbuilder/ui-ux-pro-max-skill | MIT |
 | `emil` | 21 skills | emilkowalski/skills | MIT |
 | `taste-skill` | taste-skill | Leonxlnx/taste-skill | MIT |
+| `frontend-design` | frontend-design | anthropics/claude-plugins-official | Apache-2.0 |
+| `impeccable` | impeccable | pbakaus/impeccable | Apache-2.0 |
 | `design` | accessibility-review, design-critique, design-handoff, design-system, research-synthesis, user-research, ux-copy | Claude account: anthropics/knowledge-work-plugins | Apache-2.0 |
 | `figma` | 17 skills | Claude account: Figma | not stated |
 
@@ -66,6 +83,7 @@ Some skills call a command-line tool that each laptop installs once:
 |---|---|---|---|
 | `superpowers` | 15 skills | obra/superpowers | MIT |
 | `knowledge-graph` | graphify | Graphify-Labs/graphify | Apache-2.0 |
+| `egm` | egm-bootstrap, egm-brainstorm, egm-draft, egm-drift-report, egm-lite, egm-resolve, egm-review, egm-review-loop | google/elephant-goldfish-model | Apache-2.0 |
 | `ponytail` | ponytail, ponytail-audit, ponytail-debt, ponytail-gain, ponytail-help, ponytail-review | Claude account: Dietrich Gebert | MIT |
 | `agent-skills` | 26 skills | Claude account: addyosmani/agent-skills | MIT |
 | `engineering` | 10 skills | Claude account: anthropics/knowledge-work-plugins | Apache-2.0 |

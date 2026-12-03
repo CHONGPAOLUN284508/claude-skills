@@ -73,6 +73,37 @@
       "category": "design"
     },
     {
+      "name": "frontend-design",
+      "description": "Create distinctive, production-grade frontend interfaces with high design quality. Generates creative, polished code that avoids generic AI aesthetics.",
+      "author": {
+        "name": "Anthropic",
+        "email": "support@anthropic.com"
+      },
+      "source": "./plugins/design/frontend-design",
+      "category": "design",
+      "homepage": "https://github.com/anthropics/claude-plugins-public/tree/main/plugins/frontend-design"
+    },
+    {
+      "name": "impeccable",
+      "description": "Design fluency for frontend development. 1 skill with 24 commands (/impeccable polish, /impeccable audit, /impeccable critique, etc.) and curated anti-pattern detection.",
+      "version": "4.13.1",
+      "author": {
+        "name": "Paul Bakaus",
+        "email": "paul@paulbakaus.com"
+      },
+      "source": "./plugins/design/impeccable",
+      "category": "design",
+      "homepage": "https://impeccable.style",
+      "tags": [
+        "design",
+        "frontend",
+        "ui",
+        "ux",
+        "skills",
+        "commands"
+      ]
+    },
+    {
       "name": "design",
       "description": "Accelerate design workflows \u2014 critique, design system management, UX writing, accessibility audits, research synthesis, and dev handoff. From exploration to pixel-perfect specs.",
       "source": "./plugins/design/design",
@@ -97,6 +128,16 @@
       "description": "graphify: turn a codebase or folder into a queryable knowledge graph (needs the graphify CLI)",
       "source": "./plugins/engineering/knowledge-graph",
       "category": "engineering"
+    },
+    {
+      "name": "egm",
+      "source": "./plugins/engineering/egm",
+      "description": "Develop ideas with context and review documents with fresh eyes.",
+      "author": {
+        "name": "Google LLC"
+      },
+      "category": "engineering",
+      "homepage": "https://egm.dev"
     },
     {
       "name": "ponytail",
