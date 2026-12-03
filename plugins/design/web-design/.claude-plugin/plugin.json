@@ -1,0 +1,8 @@
+{
+  "name": "web-design",
+  "description": "Review UI code against Vercel's Web Interface Guidelines",
+  "version": "1.0.0",
+  "author": {
+    "name": "Albert Chong"
+  }
+}

@@ -4,42 +4,24 @@
     "name": "Albert Chong"
   },
   "metadata": {
-    "description": "Albert's Claude Code plugins and skills, vendored for install on any machine"
+    "description": "Albert's Claude Code plugins and skills, grouped by category"
   },
   "plugins": [
     {
-      "name": "my-skills",
-      "source": "./plugins/my-skills",
-      "description": "Personal skills: 67 bergside design styles, web-design-guidelines, playwright-cli, skill-inspector"
+      "name": "design-styles",
+      "description": "67 visual design-style skills (cafe, brutalism, glassmorphism, retro, ...)",
+      "source": "./plugins/design/design-styles",
+      "category": "design"
     },
     {
-      "name": "superpowers",
-      "source": "./plugins/superpowers",
-      "description": "Core skills library: TDD, debugging, collaboration patterns, and proven techniques",
-      "version": "7.0.1",
-      "strict": true
-    },
-    {
-      "name": "document-skills",
-      "description": "Collection of document processing suite including Excel, Word, PowerPoint, and PDF capabilities",
-      "source": "./plugins/document-skills",
-      "strict": false,
-      "skills": [
-        "./skills/xlsx",
-        "./skills/docx",
-        "./skills/pptx",
-        "./skills/pdf"
-      ]
-    },
-    {
-      "name": "caveman",
-      "description": "Talk like caveman. Cut filler. Keep technical details explicit.",
-      "source": "./plugins/caveman",
-      "category": "productivity"
+      "name": "web-design",
+      "description": "Review UI code against Vercel's Web Interface Guidelines",
+      "source": "./plugins/design/web-design",
+      "category": "design"
     },
     {
       "name": "ui-ux-pro-max",
-      "source": "./plugins/ui-ux-pro-max",
+      "source": "./plugins/design/ui-ux-pro-max",
       "description": "Professional UI/UX design intelligence for AI coding assistants. Includes searchable databases of styles, colors, typography, charts, and UX guidelines for React, Next.js, Astro, Vue, Nuxt.js, Nuxt UI, Svelte, SwiftUI, React Native, Flutter, Tailwind, shadcn/ui, Jetpack Compose, Angular, Laravel, JavaFX, and Three.js.",
       "version": "2.15.0",
       "author": {
@@ -61,14 +43,15 @@
     },
     {
       "name": "emil",
-      "source": "./plugins/emil",
-      "description": "Skills for designers and engineers to build better user interfaces: animation, motion, gestures, polish, and design review."
+      "source": "./plugins/design/emil",
+      "description": "Skills for designers and engineers to build better user interfaces: animation, motion, gestures, polish, and design review.",
+      "category": "design"
     },
     {
       "name": "taste-skill",
       "description": "tasteskill 2.5.1: professional company websites at the figma.com and x.ai level, with one section per screen, real photographs, real product UI, effects kept for tech and gaming pages, and a real-browser checker and finish gate.",
       "version": "2.5.1",
-      "source": "./plugins/taste-skill",
+      "source": "./plugins/design/taste-skill",
       "skills": [
         "./skills/taste-skill"
       ],
@@ -86,7 +69,53 @@
         "taste",
         "ui",
         "websites"
-      ]
+      ],
+      "category": "design"
+    },
+    {
+      "name": "superpowers",
+      "source": "./plugins/engineering/superpowers",
+      "description": "Core skills library: TDD, debugging, collaboration patterns, and proven techniques",
+      "version": "7.0.1",
+      "strict": true,
+      "category": "engineering"
+    },
+    {
+      "name": "knowledge-graph",
+      "description": "graphify: turn a codebase or folder into a queryable knowledge graph (needs the graphify CLI)",
+      "source": "./plugins/engineering/knowledge-graph",
+      "category": "engineering"
+    },
+    {
+      "name": "browser-testing",
+      "description": "playwright-cli: browser automation and Playwright tests (needs the playwright-cli CLI)",
+      "source": "./plugins/testing/browser-testing",
+      "category": "testing"
+    },
+    {
+      "name": "security",
+      "description": "skill-inspector: review agent skills before installing them (needs the skillspector CLI)",
+      "source": "./plugins/security/security",
+      "category": "security"
+    },
+    {
+      "name": "document-skills",
+      "description": "Collection of document processing suite including Excel, Word, PowerPoint, and PDF capabilities",
+      "source": "./plugins/documents/document-skills",
+      "strict": false,
+      "skills": [
+        "./skills/xlsx",
+        "./skills/docx",
+        "./skills/pptx",
+        "./skills/pdf"
+      ],
+      "category": "documents"
+    },
+    {
+      "name": "caveman",
+      "description": "Talk like caveman. Cut filler. Keep technical details explicit.",
+      "source": "./plugins/writing-style/caveman",
+      "category": "writing-style"
     }
   ]
 }

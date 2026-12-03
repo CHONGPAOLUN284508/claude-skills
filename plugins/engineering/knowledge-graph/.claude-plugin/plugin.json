@@ -1,0 +1,8 @@
+{
+  "name": "knowledge-graph",
+  "description": "graphify: turn a codebase or folder into a queryable knowledge graph (needs the graphify CLI)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Albert Chong"
+  }
+}
