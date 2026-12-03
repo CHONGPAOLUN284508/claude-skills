@@ -4,10 +4,10 @@ My Claude Code plugins and skills, copied into one private plugin marketplace so
 
 ## Install on a new laptop
 
-Sign in to GitHub once (the repo is private): `gh auth login`, or let Git Credential Manager prompt on first use. Then:
+The repo is private, so Git needs your GitHub login. Git for Windows opens a browser sign-in the first time; or run `gh auth login` then `gh auth setup-git`. Use the HTTPS URL: the short `owner/repo` form clones over SSH and fails without an SSH key.
 
 ```powershell
-claude plugin marketplace add <your-github-username>/claude-skills
+claude plugin marketplace add https://github.com/CHONGPAOLUN284508/claude-skills.git
 claude plugin install my-skills@claude-skills
 claude plugin install superpowers@claude-skills
 claude plugin install document-skills@claude-skills
