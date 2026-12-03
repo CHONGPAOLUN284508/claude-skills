@@ -1,0 +1,68 @@
+{
+  "name": "claude-skills",
+  "owner": {
+    "name": "Albert Chong"
+  },
+  "metadata": {
+    "description": "Albert's Claude Code plugins and skills, vendored for install on any machine"
+  },
+  "plugins": [
+    {
+      "name": "my-skills",
+      "source": "./plugins/my-skills",
+      "description": "Personal skills: 67 bergside design styles, web-design-guidelines, playwright-cli, skill-inspector"
+    },
+    {
+      "name": "superpowers",
+      "source": "./plugins/superpowers",
+      "description": "Core skills library: TDD, debugging, collaboration patterns, and proven techniques",
+      "version": "7.0.1",
+      "strict": true
+    },
+    {
+      "name": "document-skills",
+      "description": "Collection of document processing suite including Excel, Word, PowerPoint, and PDF capabilities",
+      "source": "./plugins/document-skills",
+      "strict": false,
+      "skills": [
+        "./skills/xlsx",
+        "./skills/docx",
+        "./skills/pptx",
+        "./skills/pdf"
+      ]
+    },
+    {
+      "name": "caveman",
+      "description": "Talk like caveman. Cut filler. Keep technical details explicit.",
+      "source": "./plugins/caveman",
+      "category": "productivity"
+    },
+    {
+      "name": "ui-ux-pro-max",
+      "source": "./plugins/ui-ux-pro-max",
+      "description": "Professional UI/UX design intelligence for AI coding assistants. Includes searchable databases of styles, colors, typography, charts, and UX guidelines for React, Next.js, Astro, Vue, Nuxt.js, Nuxt UI, Svelte, SwiftUI, React Native, Flutter, Tailwind, shadcn/ui, Jetpack Compose, Angular, Laravel, JavaFX, and Three.js.",
+      "version": "2.15.0",
+      "author": {
+        "name": "nextlevelbuilder"
+      },
+      "keywords": [
+        "ui",
+        "ux",
+        "design",
+        "styles",
+        "typography",
+        "color-palette",
+        "accessibility",
+        "charts",
+        "components"
+      ],
+      "category": "design",
+      "strict": false
+    },
+    {
+      "name": "emil",
+      "source": "./plugins/emil",
+      "description": "Skills for designers and engineers to build better user interfaces: animation, motion, gestures, polish, and design review."
+    }
+  ]
+}
