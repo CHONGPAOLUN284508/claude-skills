@@ -1,0 +1,3 @@
+# impeccable's Windows launcher needs CRLF or cmd.exe misreads its labels (upstream #1098); its sh launcher needs LF (#1462)
+plugins/design/impeccable/**/*.cmd text eol=crlf
+plugins/design/impeccable/**/scripts/impeccable text eol=lf

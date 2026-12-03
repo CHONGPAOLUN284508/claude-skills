@@ -1,0 +1,3 @@
+# chrome-devtools-mcp runs its server from npm (npx chrome-devtools-mcp@<version>), so its source and tests are never used
+plugins/testing/chrome-devtools-mcp/src/
+plugins/testing/chrome-devtools-mcp/tests/

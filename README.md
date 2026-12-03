@@ -40,13 +40,13 @@ Install `ponytail` from inside a Claude Code session instead: `/plugin install p
 
 Update later with `claude plugin marketplace update claude-skills`. Skills are namespaced by plugin, e.g. `/design-styles:cafe`.
 
-Some skills call a command-line tool that each laptop installs once:
+Some skills call a command-line tool that each laptop installs once. The versions are pinned to match the skill copies in this repo:
 
 | Plugin | Tool | Install |
 |---|---|---|
-| knowledge-graph | `graphify` | `uv tool install graphifyy` |
-| browser-testing | `playwright-cli` | `npm install -g @playwright/cli@latest` |
-| security | `skillspector` | `uv tool install --python 3.13 git+https://github.com/NVIDIA/SkillSpector.git` |
+| knowledge-graph | `graphify` | `uv tool install graphifyy==0.9.125` |
+| browser-testing | `playwright-cli` | `npm install -g @playwright/cli@0.1.25` |
+| security | `skillspector` | `uv tool install --python 3.13 git+https://github.com/NVIDIA/SkillSpector.git@v2.13.7` |
 | taste-skill | Node 22+, Chrome | `winget install OpenJS.NodeJS.LTS` |
 
 `impeccable` downloads its design-check engine from the project's GitHub releases on first use (checksum-verified). Its hooks run after each file edit and at the end of each turn.
@@ -71,7 +71,7 @@ Then run `codegraph init` once in each project you want indexed.
 | `web-design` | web-design-guidelines | vercel-labs/agent-skills | MIT |
 | `ui-ux-pro-max` | banner-design, brand, design, design-system, slides, ui-styling, ui-ux-pro-max | nextlevelbuilder/ui-ux-pro-max-skill | MIT |
 | `emil` | 21 skills | emilkowalski/skills | MIT |
-| `taste-skill` | taste-skill | Leonxlnx/taste-skill | MIT |
+| `taste-skill` | design-taste-frontend | Leonxlnx/taste-skill | MIT |
 | `frontend-design` | frontend-design | anthropics/claude-plugins-official | Apache-2.0 |
 | `impeccable` | impeccable | pbakaus/impeccable | Apache-2.0 |
 | `design` | accessibility-review, design-critique, design-handoff, design-system, research-synthesis, user-research, ux-copy | Claude account: anthropics/knowledge-work-plugins | Apache-2.0 |
@@ -138,6 +138,16 @@ Then run `codegraph init` once in each project you want indexed.
 These are frozen copies: a plugin only changes here when its folder under `plugins/` is replaced with a newer copy.
 
 Plugins marked "Claude account" are copies of the ones the desktop app loads for my account; installing them here makes them work in the terminal and VS Code too. On a machine where the desktop app already loads them, install them from here only if you want them outside the app: in the app they would load twice. Several of them (engineering, design, productivity, figma, microsoft-docs, chrome-devtools-mcp, desktop-commander) add MCP servers; the connector ones (Slack, Asana, Notion, ...) ask you to sign in before they work.
+
+## Maintaining this repo
+
+`marketplace.json` and this README are generated from the `CATALOG` list in `scripts/build_marketplace.py`. Don't edit them by hand.
+
+- Add a plugin: copy its folder to `plugins/<category>/<name>`, add a line to `CATALOG`, then run `py scripts/build_marketplace.py`.
+- Refresh a vendored plugin: replace its folder, then run `py scripts/build_marketplace.py <name>` so it also takes the newer upstream catalog entry. Its upstream marketplace must be added on this machine.
+- Run `claude plugin validate .` before committing.
+
+`.gitignore` keeps chrome-devtools-mcp's source and tests out of the repo: its server runs from npm (`npx chrome-devtools-mcp@<version>`). `.gitattributes` keeps impeccable's Windows launcher at CRLF line endings.
 
 ## Not in this repo
 
