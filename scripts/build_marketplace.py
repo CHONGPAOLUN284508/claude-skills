@@ -198,6 +198,15 @@ lines += [
     "",
     "Then run `codegraph init` once in each project you want indexed.",
     "",
+    "Agent Reach is not a plugin either: it's a CLI that installs its own `agent-reach` skill into every AI tool it finds on the laptop (Claude Code, GitHub Copilot, Codex, ...). Install it from its GitHub release, never from PyPI: a different package there uses the same name.",
+    "",
+    "```powershell",
+    "uv tool install https://github.com/Panniantong/Agent-Reach/releases/download/v1.6.1/agent-reach.zip",
+    "agent-reach setup",
+    "```",
+    "",
+    "`setup` turns on the channels that need no login: GitHub (through your `gh` login), YouTube, Bilibili, V2EX and the web. Web reading and search go through Jina Reader and Exa. A channel that needs a login (Xiaohongshu, Twitter/X, ...) copies that one site's login from Chrome into Agent Reach's own browser when you add it, so use a secondary account there.",
+    "",
     "## Plugins by category",
 ]
 for category in CATALOG:
