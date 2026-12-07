@@ -1,0 +1,8 @@
+{
+  "name": "hairline",
+  "description": "Isometric line figures that answer the pointer: hairline-create draws a new one as a single HTML file, hairline-adopt rebuilds an SVG as one",
+  "version": "1.0.0",
+  "author": {
+    "name": "Albert Chong"
+  }
+}

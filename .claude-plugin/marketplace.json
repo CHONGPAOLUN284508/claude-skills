@@ -104,6 +104,12 @@
       ]
     },
     {
+      "name": "hairline",
+      "description": "Isometric line figures that answer the pointer: hairline-create draws a new one as a single HTML file, hairline-adopt rebuilds an SVG as one",
+      "source": "./plugins/design/hairline",
+      "category": "design"
+    },
+    {
       "name": "design",
       "description": "Accelerate design workflows \u2014 critique, design system management, UX writing, accessibility audits, research synthesis, and dev handoff. From exploration to pixel-perfect specs.",
       "source": "./plugins/design/design",
@@ -216,6 +222,20 @@
       "name": "caveman-lite",
       "description": "Talk like caveman. Short words, short sentences, no fluff.",
       "source": "./plugins/writing-style/caveman-lite",
+      "category": "writing-style"
+    },
+    {
+      "name": "humanizer",
+      "source": "./plugins/writing-style/humanizer",
+      "description": "Rewrite AI-sounding text so it reads like the writer without changing what it says.",
+      "license": "MIT",
+      "keywords": [
+        "writing",
+        "editing",
+        "humanize",
+        "prose",
+        "style"
+      ],
       "category": "writing-style"
     },
     {

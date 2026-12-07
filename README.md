@@ -15,6 +15,7 @@ claude plugin install emil@claude-skills
 claude plugin install taste-skill@claude-skills
 claude plugin install frontend-design@claude-skills
 claude plugin install impeccable@claude-skills
+claude plugin install hairline@claude-skills
 claude plugin install design@claude-skills
 claude plugin install figma@claude-skills
 claude plugin install superpowers@claude-skills
@@ -31,6 +32,7 @@ claude plugin install desktop-commander@claude-skills
 claude plugin install microsoft-docs@claude-skills
 claude plugin install caveman@claude-skills
 claude plugin install caveman-lite@claude-skills
+claude plugin install humanizer@claude-skills
 claude plugin install watermarks-remover@claude-skills --config hook_mode=check
 claude plugin install skill-creator@claude-skills
 claude plugin install cowork-plugin-management@claude-skills
@@ -48,6 +50,9 @@ Some skills call a command-line tool that each laptop installs once. The version
 | browser-testing | `playwright-cli` | `npm install -g @playwright/cli@0.1.25` |
 | security | `skillspector` | `uv tool install --python 3.13 git+https://github.com/NVIDIA/SkillSpector.git@v2.13.7` |
 | taste-skill | Node 22+, Chrome | `winget install OpenJS.NodeJS.LTS` |
+| hairline | Node, Chrome (for its preview step) | `winget install OpenJS.NodeJS.LTS` |
+
+`hairline`'s figures run on their own, as one HTML file with no dependencies. To use the 33 ready-made figures in a React or web project, add the library inside that project: `npm i @lucasmarkes/hairline`. Its preview step installs `playwright-core` once into a cache folder.
 
 `impeccable` downloads its design-check engine from the project's GitHub releases on first use (checksum-verified). Its hooks run after each file edit and at the end of each turn.
 
@@ -83,6 +88,7 @@ agent-reach setup
 | `taste-skill` | design-taste-frontend | Leonxlnx/taste-skill | MIT |
 | `frontend-design` | frontend-design | anthropics/claude-plugins-official | Apache-2.0 |
 | `impeccable` | impeccable | pbakaus/impeccable | Apache-2.0 |
+| `hairline` | hairline-adopt, hairline-create | lucasmarkes/hairline | MIT |
 | `design` | accessibility-review, design-critique, design-handoff, design-system, research-synthesis, user-research, ux-copy | Claude account: anthropics/knowledge-work-plugins | Apache-2.0 |
 | `figma` | 17 skills | Claude account: Figma | not stated |
 
@@ -135,6 +141,7 @@ agent-reach setup
 |---|---|---|---|
 | `caveman` | 22 skills | JuliusBrussee/caveman | Apache-2.0 / MIT |
 | `caveman-lite` | caveman | Claude account: akramsystems/caveman (renamed from caveman) | MIT |
+| `humanizer` | humanizer | blader/humanizer | MIT |
 | `watermarks-remover` | clean-user-facing-text, remove-ai-marks | Claude account: watermarks-remover contributors | MIT |
 
 ### plugin-tools

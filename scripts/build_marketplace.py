@@ -34,6 +34,7 @@ CATALOG = {
         ("taste-skill", "taste-skill", None, "Leonxlnx/taste-skill", "MIT"),
         ("frontend-design", "claude-plugins-official", None, "anthropics/claude-plugins-official", "Apache-2.0"),
         ("impeccable", "impeccable", None, "pbakaus/impeccable", "Apache-2.0"),
+        ("hairline", None, "Isometric line figures that answer the pointer: hairline-create draws a new one as a single HTML file, hairline-adopt rebuilds an SVG as one", "lucasmarkes/hairline", "MIT"),
         ("design", SELF, None, f"{ACCOUNT}: anthropics/knowledge-work-plugins", "Apache-2.0"),
         ("figma", SELF, None, f"{ACCOUNT}: Figma", "not stated"),
     ],
@@ -65,6 +66,7 @@ CATALOG = {
     "writing-style": [
         ("caveman", "caveman", None, "JuliusBrussee/caveman", "Apache-2.0 / MIT"),
         ("caveman-lite", SELF, None, f"{ACCOUNT}: akramsystems/caveman (renamed from caveman)", "MIT"),
+        ("humanizer", "humanizer", None, "blader/humanizer", "MIT"),
         ("watermarks-remover", SELF, None, f"{ACCOUNT}: watermarks-remover contributors", "MIT"),
     ],
     "plugin-tools": [
@@ -185,6 +187,9 @@ lines += [
     "| browser-testing | `playwright-cli` | `npm install -g @playwright/cli@0.1.25` |",
     "| security | `skillspector` | `uv tool install --python 3.13 git+https://github.com/NVIDIA/SkillSpector.git@v2.13.7` |",
     "| taste-skill | Node 22+, Chrome | `winget install OpenJS.NodeJS.LTS` |",
+    "| hairline | Node, Chrome (for its preview step) | `winget install OpenJS.NodeJS.LTS` |",
+    "",
+    "`hairline`'s figures run on their own, as one HTML file with no dependencies. To use the 33 ready-made figures in a React or web project, add the library inside that project: `npm i @lucasmarkes/hairline`. Its preview step installs `playwright-core` once into a cache folder.",
     "",
     "`impeccable` downloads its design-check engine from the project's GitHub releases on first use (checksum-verified). Its hooks run after each file edit and at the end of each turn.",
     "",
